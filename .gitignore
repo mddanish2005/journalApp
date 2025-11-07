@@ -1,0 +1,33 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+out/
+
+# Maven / Gradle
+target/
+build/
+.gradle/
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment / Secrets
+application.properties
+application.yml
+application-dev.yml
+application-prod.yml
+.env
+
+# Spring Boot specific
+spring-boot-devtools/
